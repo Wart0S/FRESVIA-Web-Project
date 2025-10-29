@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>F R E S V I A</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        a {
+            text-decoration: none;
+            color: rgb(24,84,92);
+        }
+
+       
+        #ust-menu {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 19px 40px;
+            border-bottom: 5px solid #ccc;
+            background-color: #ffffff;
+        }
+
+        .menu-link {
+            margin-left: 40px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .menu-link:hover {
+            color: #000000;
+        }
+
+     
+        #anasayfa {
+            position: relative;
+            text-align: center;
+            padding: 250px 20px;
+            padding top: 380px;
+            padding bottom: 180px;
+            border-bottom: 2px solid #ccc;
+            background-image: url("e7b6d176-a561-4120-ba98-e0c78ebe376e.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            height: 200px;
+            color: white;
+            justify-content: center;
+            align-items: center;
+        }
+
+        #anasayfa p {
+            position: relative;
+            z-index: 2;
+            color: white;
+            height: 200px;
+        }
+
+        #anasayfa::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0);
+            z-index: 1;
+            
+        }
+
+        #anasayfa button {
+            padding: 10px 25px;
+            background-color: rgb(4, 58, 96);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            margin-top: 20px;
+            position: relative;
+            z-index: 2;
+        }
+
+        #anasayfa button:hover {
+            background-color: #0056b3;
+        }
+
+        
+        #icecekler {
+            padding: 60px 20px;
+            background-color: white;
+            text-align: center;
+            border-bottom: 2px solid #ccc;
+        }
+
+        .icecek-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .icecek-container div img {
+            width: 500px;
+            border-radius: 10px;
+        }
+
+        
+        #oneriler {
+            padding: 60px 20px;
+            text-align: center;
+            border-bottom: 2px solid #ccc;
+        }
+
+        
+        #hakkimizda {
+            padding: 60px 20px;
+            text-align: center;
+            border-bottom: 2px solid #ccc;
+        }
+
+        
+        #iletisim {
+            padding: 60px 20px;
+            background-color: #f5f5f5;
+            text-align: center;
+        }
+
+        #iletisim a {
+            color: #007bff;
+        }
+
+        
+        #footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #333;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="ust-menu">
+        <a href="index.html">
+            <img src="ed64bba8-8588-4dcc-ad99-21b97947b4a1-removebg-preview.png" alt="FRESVIA LOGO" style="width:120px; cursor:pointer;">
+        </a>
+        <div>
+            <a class="menu-link" href="#icecekler">İçeceklerimiz</a>
+            <a class="menu-link" href="#oneriler">Öneriler</a>
+            <a class="menu-link" href="#hakkimizda">Hakkımızda</a>
+            <a class="menu-link" href="#iletisim">İletişim</a>
+        </div>
+    </div>
+
+    <div id="anasayfa">
+        <b><h1 style="color: rgb(255, 255, 255); text-shadow: 0 0 10px #ffffff, 0 0 20px #ffffff, 0 0 30px #000000;">F R E S V I A</h1></b>
+        <p>Doğadan bardağınıza... Tazeliği hissedin 🍃</p>
+        <button><b>İçecekleri Keşfet</b></button>
+    </div>
+
+    <div id="icecekler">
+        <h2>İçecek Çeşitlerimiz</h2>
+        <div class="icecek-container">
+            <div>
+                <img src="e7b6d176-a561-4120-ba98-e0c78ebe376e.jpg" alt="Portakallı Fresvıa">
+            </div>
+            <div>
+                <img src="90ff57e2-4ab8-41cc-a47a-601bb956aef8.jpg" alt="CoolLıme Fresvıa">
+            </div>
+            <div>
+                <img src="49f1a267-6279-425b-85c4-99f7c532d00d.jpg" alt="Blueberry Fresvıa">
+            </div>
+        </div>
+    </div>
+
+    <div id="oneriler">
+        <h2>Baristanın Önerisi ☕</h2>
+        <p><strong>PORTAKALLI FRESVIA</strong> — Yaz günlerinde serinlemenin en lezzetli yolu!</p>
+        <p>⭐️⭐️⭐️⭐️☆ (124 kişi beğendi)</p>
+    </div>
+
+    <div id="hakkimizda">
+        <h2>Hakkımızda</h2>
+        <p>FRESVIA, 2020’den beri doğal, katkısız ve taze içecekleri sizlerle buluşturuyor.
+        Her bardakta doğallığın ve ferahlığın tadını çıkarın.</p>
+    </div>
+
+    <div id="iletisim">
+        <h2>İletişim</h2>
+        <p>📍 İstanbul, Kadıköy</p>
+        <p>📞 0500 000 00 00</p>
+        <p>📸 <a href="#">@fresvia_drinks</a></p>
+    </div>
+
+    <div id="footer">
+        © 2025 FRESVIA | Tüm hakları saklıdır.
+    </div>
+
+</body>
+</html>
